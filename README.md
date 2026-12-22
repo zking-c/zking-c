@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3a4b5c,100:00d4ff&height=180&section=header&text=zking&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=vibecoder%20%E2%80%A2%20learning%20to%20code&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3a4b5c,100:00d4ff&height=220&section=header&text=zking&fontSize=72&fontColor=ffffff&fontAlignY=35&desc=vibecoder%20%E2%80%A2%20learning%20to%20code&descAlignY=62&descSize=18&animation=fadeIn" width="100%" />
 
 <br />
 
@@ -12,31 +12,21 @@
 <img src="https://img.shields.io/badge/vibecoder-00d4ff?style=for-the-badge&logoColor=black" />
 <img src="https://img.shields.io/badge/learning_the_basics-3a4b5c?style=for-the-badge&logoColor=white" />
 
-</div>
+<br /><br />
 
-<br />
+<h3>About</h3>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&repeat=true&width=450&height=45&lines=Full-time+vibecoder;Learning+to+code+properly;Always+on+PC" alt="About typing SVG" />
 
-<table>
-  <tr>
-    <td width="50%" valign="middle" align="center">
-      <h3>About</h3>
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&repeat=true&width=360&height=45&lines=Full-time+vibecoder;Learning+to+code+properly;Always+on+PC" alt="About typing SVG" />
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>Stack</h3>
-      <br />
-      <img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" alt="Tech Stack" />
-      <br /><br />
-      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-      <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
-      <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6" />
-    </td>
-  </tr>
-</table>
+<br /><br />
 
-<br />
+<h3>Stack</h3>
+<img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" alt="Tech Stack" />
+<br /><br />
+<img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6" />
 
-<div align="center">
+<br /><br />
 
 <img src="https://media.giphy.com/media/103liSxCY1NpLO/giphy.gif" width="380" alt="Iron Man HUD" />
 
